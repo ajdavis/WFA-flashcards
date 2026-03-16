@@ -1,0 +1,59 @@
+What is the priority order when surveying a scene?	1. Self  2. Bystanders  3. Patient
+What does CCABCDE stand for in the Primary Survey?	C-spine, Conscious, Airway, Breathing, Circulation (bleeding? pulse?), Damage, Environment
+What does SAMPLE stand for in patient history?	Signs/Symptoms, Allergies, Medications, Past history, Last in/last out, Events leading up to incident
+Which patients need a physical exam?	Major trauma, loss of memory / doesn't know what happened, unconscious
+What does DOTS stand for (patient exam)?	Deformity, Open wounds, Tenderness, Swelling
+What does CSM stand for, and where do you check it?	Circulation, Sensation, Motion — check on all 4 extremities
+What does AVPU stand for?	Levels of consciousness: Alert & Oriented, Verbal (responds to voice), Pain (responds to pinch), Unresponsive
+What are the levels of Alert & Oriented (A&O x0 through x4)?	x0 = conscious but can't answer questions, x1 = knows Name, x2 = knows Place, x3 = knows Time, x4 = knows Events leading to incident
+How often should you check vitals based on AVPU level?	Every 5 minutes if low AVPU (V, P, or U); every 15 minutes otherwise
+Where and how do you check heart rate?	Radial artery (patient's thumb side) with 2 fingers for 30 seconds, multiply by 2. Adult normal: 50–100 bpm.
+What is the normal adult respiratory rate, and how do you check it?	10–20 breaths per minute. Watch belly/chest movement; pretend to be checking pulse so the patient breathes unconsciously.
+Where do you check skin color on a dark-skinned patient?	Eyes, gums, or inside of lip
+What are abnormal skin signs to look for?	Color: pale, gray, blue, or red. Moisture: unusually dry or sweaty.
+What is shock?	Oxygen not getting everywhere it needs to go, and the body's response to this emergency.
+What are the three components of the cardiovascular system (in the context of shock)?	Pump (heart), Pipes (arteries), Fluid (blood)
+What are the causes of shock?	Bleeding (internal or external), anaphylaxis, heart attack, head trauma
+What are the signs and symptoms of shock?	Pale/cool/clammy skin, loss of consciousness, dizzy/nauseous/irritable/combative, patient feels cold
+How does the brain compensate for shock?	1. Fast breathing  2. Fast heart rate  3. Vasoconstriction (withdraws blood from extremities, elevating frostbite risk)
+What is the treatment for shock?	Control external bleeding, keep warm (space blanket), lie down & elevate legs (unless upper body/head bleeding), CPR, aspirin if heart attack, calm the patient. Internal bleeding → evacuate now.
+What are the 3 steps of soft tissue injury management (in order)?	1. Bleeding control  2. Cleaning  3. Bandaging
+What are the 4 steps of bleeding control (in order)?	1. Direct pressure (well-aimed at source)  2. Pressure dressing  3. Hemostatic agent  4. Tourniquet
+What should you use to wash a wound?	Soap and water — not alcohol or peroxide, which further damage tissues. Irrigate with bike bottle, hydration bladder, irrigation syringe, or spray bottle.
+What materials should you use for wound bandaging?	Non-stick pad, antibiotic (e.g. manuka honey), cling wrap / vet wrap
+What are the signs and symptoms of head trauma?	Loss of consciousness, dizzy, grumpy, sleepy, cerebrospinal fluid leaking from ears & nose, bleeding, dilated/unequal/non-light-responsive pupils, visual disturbance, headache
+What is the treatment for head trauma?	Immobilize head & neck, control bleeding (pressure + hemostatic agent, no tourniquet), CPR if needed, treat for shock (keep warm), let CSF flow, get SAMPLE history ASAP before patient loses consciousness, don't leave patient alone, minimize mental stimulation. OK to let patient sleep (doesn't cause coma) but watch for aspirated vomit.
+What is a sprain vs. a strain?	Sprain = joint injury. Strain = muscle injury.
+What is the treatment for a sprain?	RICE: Rest, Ice, Compression, Elevation
+What is the treatment for a strain?	MICE: Movement, Ice, Compression, Elevation
+When should you consider a fracture?	Decreased CSMs, pinpoint pain, long-lasting pain, patient "guards" the injury, angulation or bones sticking out
+What is the treatment for a fracture?	Control bleeding, treat for shock, ice, splint. If CSMs are poor in the wilderness, pull limb straight to restore circulation. Compound fracture: cover the exposed bone with saline-moistened bandage + watertight wrap. Evacuate.
+What are the reasons to splint?	Immobilize, comfort, protection, possibly restore CSM, allow for evacuation
+What are the principles of splinting?	Check CSM before, after, and periodically. Fill gaps with padding. Tie above & below injury (not on top of it). Immobilize joints above & below injury. A great splint is adjustable, rigid, and padded. Use surgeon's knot (overhand with extra wrap) finished with a bow for adjustability.
+What is the treatment for a dislocation?	1. Check CSMs (dislocation may have pinched an artery)  2. If in the wilderness, try once to realign  3. Whether aligned or not, splint and evacuate
+What are the 5 prerequisites for spinal clearing?	1. Alert & oriented x4 and sober  2. No neck or back pain  3. No distracting injuries  4. No numbness or tingling  5. CSM in all extremities
+What are the 4 steps of spinal clearing?	1. Check A&O and sober  2. Check for neck/back pain — roll patient on side and feel along spine  3. Check CSMs on all 4 extremities  4. Patient moves head right, left, up, then down, feeling for pain or grinding
+What are the three types of burns?	Thermal, chemical, electrical
+What is the treatment for burns?	Remove patient from source (e.g. clothes soaked in boiling water), irrigate with cool water 15–20 minutes, remove constricting items before swelling, don't pop blisters, burn gel, manuka honey, light dressing, treat for shock (keep warm).
+What are the signs and symptoms of heat exhaustion?	Headache, nausea, pale/cool/clammy skin, grumpy, dizzy, cramps
+What is the treatment for heat exhaustion?	Cool the patient off. Hydrate with electrolytes — patient should eat electrolytes, then drink water + electrolytes: "eat one, drink one." Improvised electrolyte mix: any sugar + salt.
+How do you distinguish heat stroke from heat exhaustion?	Red, hot, dry skin = heat stroke (life threatening). "No sweat: life threat."
+What are the signs and symptoms of heat stroke?	Red/hot/dry skin, throbbing headache, light sensitive, nausea/vomiting, severe cramps, combative, low level of consciousness
+What is the treatment for heat stroke?	Rapid cooling (going too fast is a myth), but don't cool too much (watch for shivering). Hydrate same as heat exhaustion ("eat one, drink one"). Send to hospital.
+What are the 4 mechanisms of heat loss?	Conduction (touching something cold), Convection (wind), Evaporation (sweat/water), Radiation
+What are the signs and symptoms of hypothermia?	The "umbles": Fumble, Mumble, Grumble, Stumble, Tumble. Also lethargic, shivering. Seems drunk, slow heart rate and respiration. Extreme hypothermia: stops shivering, may think they're hot.
+What is the treatment for hypothermia?	Space blanket inside clothes, dry clothes, bring inside or start a fire. Food: start with sugar, then carbs, then heavier food. Hot drink.
+How do you prevent hypothermia?	Conduction: don't sit on cold/metal. Convection: rain shell. Evaporation: change wet clothes, avoid sweating ("be bold, start cold"). Radiation: wear wool & synthetics (not cotton). Eat and drink plenty. Pack for cold/wet/windy regardless of forecast.
+What are the 3 degrees of frostbite?	1st: white, waxy, soft ("frostnip"). 2nd: blisters or blood blisters. 3rd: frozen, black or white.
+What is the treatment for 1st/2nd degree frostbite?	Tepid water soak, skin-to-skin rewarming, no vigorous massage (damages tissues more), warm the whole body to warm extremities.
+What is the treatment for 3rd degree frostbite?	Do NOT rewarm (painful and pointless — will be amputated). Evacuate.
+How do you prevent frostbite?	Wear wool & synthetics, move, avoid tight clothing or excessive layers becoming tight, keep your core warm, don't get lost in the cold.
+What is a local allergic reaction and how do you treat it?	Red, swollen, itchy at site of exposure. Treatment: palliative (ice, ointment, baking soda). If history of anaphylaxis: call 911 and give Benadryl.
+What is a systemic allergic reaction and how do you treat it?	Red, swollen, itchy, splotchy AWAY from site of exposure. Treatment: Benadryl. If history of anaphylaxis: epi-pen + Benadryl + evacuate.
+What are the signs of anaphylaxis?	Can't breathe / swollen airway, sense of doom, dizzy/fainting, swelling of lips/tongue/throat, cramps/nausea/vomiting/diarrhea, low blood pressure, red face.
+What is the treatment for anaphylaxis?	Epi-pen + Benadryl + evacuate (regardless of prior history).
+What are the steps to administer an epi-pen?	1. Call 911  2. Remove cap, keep fingers clear of both ends  3. Find spot on patient's thigh (avoid pocket items)  4. Jab and hold, count aloud from 10 to 1  5. Pull out, massage injection site  6. Give Benadryl  7. Go meet ambulance, be ready to use epi-pen again. Note: epi-pen makes patient very amped up (it's adrenaline).
+How do you prevent and find ticks?	Prevention: light-color clothes, sit on white sheet, tuck pants into socks & shirt into pants, permethrin, cedarcide. Finding: leave clothes outside, thorough tick-check, shower (removes unembedded ticks).
+How do you remove a tick?	Grasp tick head with pointy tweezers, pull straight out. Save the tick to be tested: tickreport.com.
+What is the treatment for an asthma attack?	Calm the patient. Patient determines best position (standing OK). Use emergency inhaler (not maintenance). Two puffs: exhale, puff and inhale, hold 10 seconds, repeat. No inhaler: breathe in through nose, exhale slowly through pursed lips (like extinguishing a candle).
+What is the wilderness treatment for a diabetic emergency?	Give sugar, regardless of whether blood sugar is high or low (won't hurt if already high). Administer ASAP before they lose consciousness.
